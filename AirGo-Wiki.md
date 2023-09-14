@@ -55,13 +55,14 @@ bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/v2/server/scripts
 
 ### 2-1-4 配置ssl
 
-使用debian，ununtu，centos系统，执行以下命令，根据提示申请证书
+- 使用debian，ununtu，centos系统，执行以下命令，根据提示申请证书
 
 ```
 bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/v2/server/scripts/install.sh)
 ```
 
-如果使用自定义ssl，只需在安装目录（/usr/local/AirGo/）下，配置 `air.cer`，`air.key`
+- 如果使用自定义ssl，只需在安装目录（/usr/local/AirGo/）下，配置 `air.cer`，`air.key`
+- 配置完ssl，需重启服务生效
 
 ### 2-1-5 前端部署到[Vercel](https://vercel.com)，实现前后分离
 
@@ -78,7 +79,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/v2/server/scripts
 
 ### 2-2-2 配置文件
 
-修改/usr/local/AirGo/config.yaml，根据自己的情况修改数据库、默认管理员等参数，并且将**http端口设置为非80端口**，**https设置为非443端口**，避免和宝塔面板端口冲突
+- 修改/usr/local/AirGo/config.yaml，根据自己的情况修改数据库、默认管理员等参数，并且将**http端口设置为非80端口**，**https设置为非443端口**，避免和宝塔面板端口冲突
 
 ### 2-2-3 启动
 同2-1-3
