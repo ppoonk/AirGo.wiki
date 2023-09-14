@@ -18,42 +18,22 @@
 
 <hr/>
 
-# 文档目录
-
-<!-- TOC -->
-* [1 面板部分功能展示](#1-面板部分功能展示)
-* [2 安装教程](#2-安装教程)
-  * [2-1 直接部署](#2-1-直接部署)
-    * [2-1-1 安装`AirGo`核心](#2-1-1-安装-airgo-核心)
-    * [2-1-2 配置文件](#2-1-2-配置文件)
-    * [2-1-3 启动](#2-1-3-启动)
-    * [2-1-4 配置ssl](#2-1-4-配置ssl)
-    * [2-1-5 前端部署到Vercel，实现前后分离](#2-1-5-前端部署到-vercel-实现前后分离)
-  * [2-2 使用宝塔面板部署](#2-2-使用宝塔面板部署)
-    * [2-2-1 安装`AirGo`核心](#2-2-1-安装-airgo-核心)
-    * [2-2-2 配置文件](#2-2-2-配置文件)
-    * [2-2-3 启动](#2-2-3-启动)
-    * [2-2-4 配置ssl](#2-2-4-配置ssl)
-    * [2-2-5 前端部署到Vercel，实现前后分离](#2-2-5-前端部署到-vercel-实现前后分离)
-* [3 对接XrayR](#3-对接xrayr)
-* [4 其他说明](#4-其他说明)
-<!-- TOC -->
-
-<hr/>
-
-
 # 1 面板部分功能展示
 
 <table>
 <tr>
-    <td> <img src="">
-    <td> <img src="">
+    <td> <img src="https://telegraph-image.pages.dev/file/0a377278d4d264a8c0521.png">
+    <td> <img src="https://telegraph-image.pages.dev/file/533bff998724b7bd87ef0.png">
+<tr>
+    <td> <img src="https://telegraph-image.pages.dev/file/1a8eb3c9bf615ea4c4cd0.png">
+    <td> <img src="https://telegraph-image.pages.dev/file/b17bf699f6cc3e47b0d1f.png">
 </table>
 
 
 
 
 # 2 安装教程
+>前后分离开发，并且静态资源嵌入可执行文件中，所以部署非常灵活。下面仅列举常用的几种方式，更多部署方式请自行实践
 
 ## 2-1 直接部署
 
@@ -88,7 +68,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/v2/server/scripts
 - fork本项目，修改`项目/web/.env`的`VITE_API_URL`字段为自己的后端地址
 - 登录[Vercel](https://vercel.com)，Add New Project，参考下图配置
 ![image](https://telegraph-image.pages.dev/file/45b42a633b066deb52abb.png)
-- 部署成功后，自定义域名即可（域名解析到
+- 部署成功后，自定义域名即可（域名解析到76.76.21.21)
 
 ## 2-2 使用[宝塔面板](https://www.bt.cn/)部署
 
