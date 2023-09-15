@@ -68,7 +68,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/v2/server/scripts
 
 - fork本项目，修改`项目/web/.env`的`VITE_API_URL`字段为自己的后端地址
 - 登录[Vercel](https://vercel.com)，Add New Project，参考下图配置
-![image](https://telegraph-image.pages.dev/file/45b42a633b066deb52abb.png)
+![image](https://telegraph-image.pages.dev/file/4f352a36513f517ff859a.png)
 - 部署成功后，自定义域名即可（域名解析到76.76.21.21)
 
 ## 2-2 使用[宝塔面板](https://www.bt.cn/)部署
