@@ -68,7 +68,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/v2/server/scripts
 
 - fork本项目，修改`项目/web/.env`的`VITE_API_URL`字段为自己的后端地址
 - 登录[Vercel](https://vercel.com)，Add New Project，参考下图配置
-![image](https://telegraph-image.pages.dev/file/bd0c667ea0cfb286ed825.png)
+![image](https://telegraph-image.pages.dev/file/45b42a633b066deb52abb.png)
 - 部署成功后，自定义域名即可（域名解析到76.76.21.21)
 
 ## 2-2 使用[宝塔面板](https://www.bt.cn/)部署
@@ -91,7 +91,46 @@ bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/v2/server/scripts
 ### 2-2-5 前端部署到[Vercel](https://vercel.com)，实现前后分离
 同2-1-5
 
-## 2-3 手动安装
+## 2-4 Docker部署
+
+- 在合适的目录新建配置文件，例如：/$PWD/air/config.yaml，配置文件内容如下：
+
+```
+system:
+  admin-email: admin@oicq.com
+  admin-password: adminadmin
+  http-port: 80
+  https-port: 443
+  db-type: sqlite
+mysql:
+  address: mysql.sql.com
+  port: 3306
+  config: charset=utf8mb4&parseTime=True&loc=Local
+  db-name: imdemo
+  username: imdemo
+  password: xxxxxx
+  max-idle-conns: 10
+  max-open-conns: 100
+sqlite:
+  path: ./air.db
+
+```
+- 根据自己的需求，修改配置文件，启动docker命令参考如下：
+
+```
+docker run -tid \
+  -v $PWD/air/config.yaml:/air/config.yaml \
+  -p 80:80 \
+  -p 443:443 \
+  --name airgo \
+  --restart always \
+  --privileged=true \
+  ppoiuty/airgo:latest
+```
+
+
+
+## 2-5 手动安装
 linux,darwin 下载对应压缩包，解压后启动：`./AirGo -start`
 
 # 5 关于套餐监控
@@ -136,13 +175,5 @@ linux,darwin 下载对应压缩包，解压后启动：`./AirGo -start`
 
 # 5 开发注意事项
 - 手动编译，脚本在`项目/server/scripts/install.sh`
-- github action 自动构建脚本在`项目/server/scripts/auto-build-release-embed-xgo.yml`
-- 
 
 # 6 其他说明
-本人不是专业程序员，开发这个项目纯粹用的业余时间，可能更新会较为缓慢。代码难免有不妥之处，欢迎指正。
-
-- 一些遗憾：
-- 支付方式写的较为简单，只写了alipay，购买逻辑也有待优化，欢迎大佬提供建议
-- 敏感数据（支付信息，订单信息，用户信息等）没有加密，不知道有没有泄露风险
-- 对前端不熟悉，还有优化、美化的空间
