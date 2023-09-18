@@ -133,23 +133,23 @@ docker run -tid \
 ## 2-5 手动安装
 linux,darwin 下载对应压缩包，解压后启动：`./AirGo -start`
 
-# 5 关于套餐监控
+# 3 关于套餐监控
 >本人是个免流佬，这个功能纯粹是免流用的，可能大部分人用不到，可以跳过。免流一般用青龙面板或者1ts这个app监控流量，我参考部分开源项目，然后用安卓的KWGT这个组件app，写了个简单的流量监控组件。
 支持联通，电信手机号。
-## 5-1 功能简介
+## 3-1 功能简介
 <table>
 <tr>
     <td> <img src="https://wiki.airgoo.link/assets/home.368f2b00.jpeg">
 </table>
 
-## 5-1 下载
+## 3-2 下载
 
 [KWGT下载](https://www.123pan.com/s/oIT9-qhyxH.html)
 
 [AirGo插件下载---<font color=red>更新时间：2023-08-31</font>](https://www.123pan.com/s/oIT9-QxyxH.html)
 
 
-## 5-2 安装
+## 3-3 安装
 
 - 安装KWGT，在桌面添加Kustom Widget，先选择4x4尺寸，在添加插件后可自行调整大小
 ![kwgt1](https://wiki.airgoo.link/assets/kwgt1.efa3c135.jpg)
