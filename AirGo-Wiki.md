@@ -174,6 +174,6 @@ linux,darwin 下载对应压缩包，解压后启动：`./AirGo -start`
 本项目使用sspanel同名api，所以对接只需将面板类型设置为`sspanel`即可
 
 # 5 开发注意事项
-- 手动编译，脚本在`项目/server/scripts/install.sh`
+- 手动编译，脚本在`项目/server/scripts/build.sh`
 
 # 6 其他说明
