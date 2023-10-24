@@ -42,7 +42,7 @@
 使用debian，ununtu，centos系统，执行以下命令，根据提示安装AirGo核心
 
 ```
-bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/v2/server/scripts/install.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/main/server/scripts/install.sh)
 ```
 ### 2-1-2 配置文件
 
@@ -57,7 +57,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/v2/server/scripts
 - 使用debian，ununtu，centos系统，执行以下命令，根据提示申请证书
 
 ```
-bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/v2/server/scripts/install.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/main/server/scripts/install.sh)
 ```
 - 不需要前后分离的话，进行到这一步就可以了
 - 如果使用自定义ssl，只需在安装目录（/usr/local/AirGo/）下，配置 `air.cer`，`air.key`
