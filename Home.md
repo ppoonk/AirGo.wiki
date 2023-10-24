@@ -15,4 +15,4 @@
 * 添加节点页面移除对trojan的支持
 * 适配Shadowsocks节点
 * 适配reality参数
-* 适配XrayR，面板类型选择AirGo（https://github.com/ppoonk/XrayR-for-AirGo）
+* 适配XrayR，面板类型选择AirGo [https://github.com/ppoonk/XrayR-for-AirGo](https://github.com/ppoonk/XrayR-for-AirGo)
