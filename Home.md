@@ -14,7 +14,7 @@
 - 用订阅链接显示不全
 - logo链接无法修改
 
-**该版本请重新部署！！！！！否则部分资源无法加载**
+**该版本请重新部署！并安装最新适配的[XrayR-for-AirGo](https://github.com/ppoonk/AirGo/wiki/AirGo-Wiki#3-%E5%AF%B9%E6%8E%A5xrayr%E7%AD%89%E5%90%8E%E7%AB%AF)，否则部分资源无法加载**
 
 
 
