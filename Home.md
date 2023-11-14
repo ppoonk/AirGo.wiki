@@ -1,5 +1,15 @@
 # 更新记录
 
+# 0.1.0
+**功能优化与改进**
+
+- 优化部分前端效果
+- 修改部分api
+- 增加线程池
+- 优化升级逻辑
+
+**该版本与之前版本不兼容，请重新部署！并安装最新适配的[XrayR-for-AirGo](https://github.com/ppoonk/AirGo/wiki/AirGo-Wiki#3-%E5%AF%B9%E6%8E%A5xrayr%E7%AD%89%E5%90%8E%E7%AB%AF)，否则部分资源无法加载**
+
 # 0.0.4
 **功能优化与改进** 
 
