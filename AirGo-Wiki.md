@@ -22,11 +22,11 @@
 
 <table>
 <tr>
-    <td> <img src="https://telegraph-image.pages.dev/file/0a377278d4d264a8c0521.png">
+    <td> <img src="https://telegraph-image.pages.dev/file/6c155e3649101c65c4c67.png">
     <td> <img src="https://telegraph-image.pages.dev/file/533bff998724b7bd87ef0.png">
 <tr>
     <td> <img src="https://telegraph-image.pages.dev/file/1a8eb3c9bf615ea4c4cd0.png">
-    <td> <img src="https://telegraph-image.pages.dev/file/b17bf699f6cc3e47b0d1f.png">
+    <td> <img src="https://telegraph-image.pages.dev/file/149800a378b536600ab07.png">
 </table>
 
 
