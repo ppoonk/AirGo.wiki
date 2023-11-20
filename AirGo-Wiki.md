@@ -133,7 +133,7 @@ docker run -tid \
 
 # 3 对接XrayR
 ```
-2.1.6版本适配XrayR，启用AirGo面板类型，搭配XrayR-for-AirGo使用
+搭配XrayR-for-AirGo使用
 ```
 XrayR-for-AirGo项目地址：[https://github.com/ppoonk/XrayR-for-AirGo](https://github.com/ppoonk/XrayR-for-AirGo)
 ## 3.1 直接安装
