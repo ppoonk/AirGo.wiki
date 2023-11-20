@@ -131,7 +131,7 @@ docker run -tid \
 下载对应压缩包，解压后启动：`./AirGo -start`
 
 
-# 3 对接XrayR等后端
+# 3 对接XrayR
 ```
 2.1.6版本适配XrayR，启用AirGo面板类型，搭配XrayR-for-AirGo使用
 ```
@@ -318,5 +318,41 @@ ppoiuty/xrayr:latest
 - `DisableLocalREALITYConfig`设为true，reality配置由远程下发
 - `EnableVless`无需理会，配置由远程下发
 
-# 4 开发注意事项
-- 手动编译，脚本在`项目/server/scripts/install.sh`
+# 4 对接hysteria2
+
+shy (server of hysteria2)
+一个基于hysteria2核心的多用户后端框架，项目地址：[https://github.com/ppoonk/shy](https://github.com/ppoonk/shy)
+
+## 4.1 一键部署
+```
+bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/shy/main/scripts/install.sh)
+```
+## 4.2 配置文件
+路径`/usr/local/shy/`
+```
+panel:
+  panelType: AirGo
+  apiHost: http://127.0.0.1:8899
+  nodeID: 4
+  key: airgo
+  duration: 60
+tls:
+  cert: xxx.crt
+  key: xxx.key
+udpIdleTimeout: 90s
+ignoreClientBandwidth: true
+```
+- panelType：面板类型，目前仅对接了AirGo面板
+- apiHost：面板地址
+- nodeID：节点id
+- key：前后端通信密钥
+- duration：轮询时间间隔
+- tls(cert,key)：ssl证书路径
+- 更多配置参数同hysteria2官方：[hysteria2中文文档](https://v2.hysteria.network/zh/docs/getting-started/Installation/)
+
+## 4.3 启动
+`systemctl start shy`
+
+
+# 5 开发注意事项
+- 手动编译，脚本在`项目/server/scripts/build.sh`
