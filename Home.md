@@ -1,5 +1,11 @@
 # 更新记录
 
+# 0.1.1
+
+**优化与改进**
+
+- 支持hysteria2，hysteria2后端项目地址：[shy——server of hysteria2](https://github.com/ppoonk/shy)
+
 # 0.1.0
 **功能优化与改进**
 
