@@ -308,7 +308,7 @@ ppoiuty/xrayr:latest
 ```
 
 
-## 3.2 XrayR配置文件说明
+## 3.3 XrayR配置文件说明
 默认路径 /usr/local/XrayR/config.yml。以下字段需注意：
 - `PanelType`为 AirGo
 - `ApiHost`必填
