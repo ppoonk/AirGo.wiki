@@ -127,6 +127,24 @@ docker run -tid \
   ppoiuty/airgo:latest
 ```
 
+docker compose参考如下：
+```
+version: '3'
+
+services:
+  airgo:
+    container_name: airgo
+    image: ppoiuty/airgo:latest
+    ports:
+      - "80:80"
+      - "443:443"
+    restart: "always"
+    privileged: true
+    volumes:
+      - ./config.yaml:/air/config.yaml
+```
+
+
 ## 2-5 手动安装
 下载对应压缩包，解压后启动：`./AirGo -start`
 
