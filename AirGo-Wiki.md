@@ -371,6 +371,12 @@ ignoreClientBandwidth: true
 ## 4.3 启动
 `systemctl start shy`
 
+# 5 更新核心
+更新前请自行做好数据备份！
+- 使用脚本一键更新，`bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/main/server/scripts/install.sh)`
+- 手动更新，进入安装目录，`systemctl stop AirGo`，`./AirGo -update`, `systemctl start AirGo`
+- docker安装方式更新，参考上述例子
 
-# 5 开发注意事项
+
+# 0 开发注意事项
 - 手动编译，脚本在`项目/server/scripts/build.sh`
