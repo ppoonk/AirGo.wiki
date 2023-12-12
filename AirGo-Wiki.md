@@ -373,9 +373,16 @@ ignoreClientBandwidth: true
 
 # 5 更新核心
 更新前请自行做好数据备份！
-- 使用脚本一键更新，`bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/main/server/scripts/install.sh)`
-- 手动更新，进入安装目录，`systemctl stop AirGo`，`./AirGo -update`, `systemctl start AirGo`
-- docker安装方式更新，参考上述例子
+## 5.1 使用的是Mysql数据库
+* 下载核心，在安装目录替换`AirGo`二进制文件为最新版
+* 登录数据库
+* `SET foreign_key_checks = 0;`  // 先设置外键约束检查关闭
+* 安装目录执行 `./AirGo -update`，// 升级数据
+* `SET foreign_key_checks = 1;` // 开启外键约束检查，以保持表结构完整性
+## 5.2 使用的是sqlite3
+* 因为sqlite3外键默认是关闭的,所以直接使用一键脚本
+`bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/main/server/scripts/install.sh)`
+## 5.3 docker安装的AirGo, 参考上面的步骤，自行升级。
 
 
 # 0 开发注意事项
