@@ -375,10 +375,10 @@ ignoreClientBandwidth: true
 更新前请自行做好数据备份！
 ## 5.1 使用的是Mysql数据库
 * 下载核心，在安装目录替换`AirGo`二进制文件为最新版
-* 登录数据库
-* `SET foreign_key_checks = 0;`  // 先设置外键约束检查关闭
+* 登录你的Mysql数据库
+* `SET GLOBAL FOREIGN_KEY_CHECKS = 0; `  //全局外键约束检查关闭
 * 安装目录执行 `./AirGo -update`，// 升级数据
-* `SET foreign_key_checks = 1;` // 开启外键约束检查，以保持表结构完整性
+* `SET GLOBAL FOREIGN_KEY_CHECKS = 1; ` // 全局外键约束检查开启
 ## 5.2 使用的是sqlite3
 * 因为sqlite3外键默认是关闭的,所以直接使用一键脚本
 `bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/main/server/scripts/install.sh)`
