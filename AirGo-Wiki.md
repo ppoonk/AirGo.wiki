@@ -161,17 +161,6 @@ services:
 * `db-type: mysql`
 * `db-type: sqlite`
 
-如果使用的是mysql(mariadb)，为了兼容性，请删掉my.cnf中的`ONLY_FULL_GROUP_BY`参数：
-```
-[mysqld]
-********
-********
-sql_mode=NO_ENGINE_SUBSTITUTION,STRICT_TRANS_TABLES,ONLY_FULL_GROUP_BY
-********
-********
-```
-
-
 # 3 对接XrayR
 ```
 搭配XrayR-for-AirGo使用
