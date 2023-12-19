@@ -74,21 +74,29 @@ bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/main/server/scrip
 
 ### 2-2-1 安装`AirGo`核心
 
-同2-1-1
+使用debian，ununtu，centos系统，执行以下命令，根据提示安装AirGo核心
+
+```
+bash <(curl -Ls https://raw.githubusercontent.com/ppoonk/AirGo/main/server/scripts/install.sh)
+```
 
 ### 2-2-2 配置文件
 
 - 修改/usr/local/AirGo/config.yaml，根据自己的情况修改数据库、默认管理员等参数，并且将**http端口设置为非80端口**，**https设置为非443端口**，避免和宝塔面板端口冲突
 
 ### 2-2-3 启动
-同2-1-3
+- 执行：`systemctl start AirGo`，浏览器访问：`http://ip:port`
+- 或者终端输入：`AirGo`，根据提示启动
 
 ### 2-2-4 配置ssl
 - 使用本项目提供的脚本申请，或者自定义ssl，同2-1-4
 - 使用[宝塔面板](https://www.bt.cn/)申请，先申请ssl，再开启反向代理，参考[宝塔网站开启反向代理时无法申请和自动续签SSL证书的解决办法](https://blog.csdn.net/qq_45576664/article/details/130171014)
 
 ### 2-2-5 前端部署到[Vercel](https://vercel.com)，实现前后分离
-同2-1-5
+- fork本项目，修改`项目/web/.env`的`VITE_API_URL`字段为自己的后端地址（由于vercel的限制，请填https接口地址）
+- 登录[Vercel](https://vercel.com)，Add New Project，参考下图配置，注意红圈内的设置！
+![image](https://telegraph-image.pages.dev/file/afe97f45857b988ebd005.png)
+- 部署成功后，自定义域名即可（域名解析到76.76.21.21)
 
 ## 2-4 Docker部署
 
@@ -147,6 +155,21 @@ services:
 
 ## 2-5 手动安装
 下载对应压缩包，解压后启动：`./AirGo -start`
+
+## 数据库类型说明
+支持mysql(mariadb)、sqlite3，在配置文件中的对应字段如下
+* `db-type: mysql`
+* `db-type: sqlite`
+
+如果使用的是mysql(mariadb)，为了兼容性，请删掉my.cnf中的`ONLY_FULL_GROUP_BY`参数：
+```
+[mysqld]
+********
+********
+sql_mode=NO_ENGINE_SUBSTITUTION,STRICT_TRANS_TABLES,ONLY_FULL_GROUP_BY
+********
+********
+```
 
 
 # 3 对接XrayR
