@@ -158,7 +158,7 @@ services:
 - windows下载对应压缩包，解压后启动：`.\AirGo -start`
 
 
-## 数据库类型说明
+## 2-6 数据库类型说明
 支持mysql(mariadb)、sqlite3，在配置文件中的对应字段如下
 * `db-type: mysql`
 * `db-type: sqlite`
